@@ -3,3 +3,7 @@ build/
 JUCE_build/
 *.o
 *.a
+*.dylib
+*.vst3
+*.component
+*.aaxplugin
